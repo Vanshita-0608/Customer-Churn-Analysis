@@ -125,7 +125,7 @@ Customer-Churn-Analysis/
 └── README.md
 ```
 
-*The repository structure should reflect the actual filenames in the GitHub repository.*
+
 
 ## 10. Conclusion
 
